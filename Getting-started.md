@@ -19,3 +19,13 @@ Just click 'Add' now. Now your have created your first song selection. One song 
 
 Afterwards your mpdj Mainwindow will look like this.
 ![Our first few selections.](https://user-images.githubusercontent.com/2963034/107159302-5effe300-698f-11eb-9fa7-461a8300c0b9.png)
+
+By now you should have some questions. What is all the fuzz about selections? I just want to listen to music. In which order are this selections played, anyway? This does not make any sense, why don't we just use shuffle and not this stuff I am far to drunk for? Please bear with me here ;).
+
+We will connect this selections, now. Selections which are connected will be enqueued one after another. We will connect the collections now by setting the cell stand for the connection from 0 to 1. So this collections will be connected. We want to connect:
+* Grunge to Stoner Rock
+* Grunge to Goth
+* Goth to Death Metal
+* Death Metal to Stoner
+This does not make sense, this is an example. This is how your window will look like:
+![Our first connections](https://user-images.githubusercontent.com/2963034/107159550-1d703780-6991-11eb-9b37-d58784ff9fc2.png)
