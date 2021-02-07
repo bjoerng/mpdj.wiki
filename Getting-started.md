@@ -30,3 +30,13 @@ We will connect this selections, now. Selections which are connected will be enq
 This does not make sense, this is an example. This is how your window will look like:
 
 ![Our first connections](https://user-images.githubusercontent.com/2963034/107159550-1d703780-6991-11eb-9b37-d58784ff9fc2.png)
+
+So after Grunge only Stoner Rock and Goth will be possible, after Goth only Death Metal and Grunge, after Stoner Rock only Death Metal and Grunge... you get the trick. If you choose the selections and connections in a smart way, you will get a certain kind of flow in your playlist, almost like a DJ is putting the songs in order.
+
+But how the fudge do you use this fancy thing now to play any music? At the moment I only created a graph and graphs are boring maths.
+
+Save your newly created mpdj to a file, for example 'best_party_ever.mpdj'. When you did this, run:
+
+mpdj_runner.py -A localhost -p 6600 -f best_party_ever.mpdj 
+
+assuming your mpd listens on localhost:6600. mpdj will handle the rest for you. Now your party will be great ;)
