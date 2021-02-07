@@ -28,4 +28,5 @@ We will connect this selections, now. Selections which are connected will be enq
 * Goth to Death Metal
 * Death Metal to Stoner
 This does not make sense, this is an example. This is how your window will look like:
+
 ![Our first connections](https://user-images.githubusercontent.com/2963034/107159550-1d703780-6991-11eb-9b37-d58784ff9fc2.png)
