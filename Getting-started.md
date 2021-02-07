@@ -18,4 +18,4 @@ Now we have to put in a name for Grunge selection, this is easy, we call it 'Gru
 Just click 'Add' now. Now your have created your first song selection. One song selection alone usually does not make much sense. Lets create the other collections the same way.
 
 Afterwards your mpdj Mainwindow will look like this.
-![Our first few selections.](https://user-images.githubusercontent.com/2963034/107159250-28c26380-698f-11eb-85c1-bc552245749e.png)
+![Our first few selections.](https://user-images.githubusercontent.com/2963034/107159302-5effe300-698f-11eb-9fa7-461a8300c0b9.png)
