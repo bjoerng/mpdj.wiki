@@ -40,3 +40,8 @@ Save your newly created mpdj to a file, for example 'best_party_ever.mpdj'. When
 mpdj_runner.py -A localhost -p 6600 -f best_party_ever.mpdj 
 
 assuming your mpd listens on localhost:6600. mpdj will handle the rest for you. Now your party will be great ;)
+
+This still does not make any sense to me, why the hassle with so little collections?
+Well....
+![Big church](https://user-images.githubusercontent.com/2963034/107157704-e7798600-6985-11eb-9e7f-2943522d4562.jpg)
+
